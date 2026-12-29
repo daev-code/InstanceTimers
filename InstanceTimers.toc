@@ -3,6 +3,7 @@
 ## Notes: Tracks your 5 instance lockouts for you.
 ## Author: ehawne
 ## Version: 2.0.0
+## X-Website: https://github.com/daev-code/InstanceTimers
 ## SavedVariables: InstanceTimersDB
 ## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
 
