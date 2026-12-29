@@ -1,6 +1,9 @@
-## Interface: 11200
+## Interface: 16001
 ## Title: Instance Timers
 ## Notes: Tracks your 5 instance lockouts for you.
 ## Author: ehawne
+## Version: 2.0.0
 ## SavedVariables: InstanceTimersDB
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+
 InstanceTimers.lua

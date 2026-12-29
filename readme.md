@@ -1,20 +1,9 @@
 Instance Lockout Timers
 ===
 
-This addon for 1.12 vanilla wow clients tracks your 5 instance lockouts for you.  
+Tracks your 5 instances per hour. Open the window with the minimap button, `/its` or `/instancetimers`.
 
-Check your current lockouts with either  
-```
-/instancetimers
-/its
-```
+The game does not tell whether the instance you enter is a new one. If you go back into the same one, remove the
+extra timer with the cross on its line. Running back to your body does not add a timer.
 
-A limitation of the 1.12 client is that you can't know if your instance entrance is fresh. If you die and have to run back inside a new timer will be formed. In this case you may remove it with the follow commands, which all do the same thing.  
-```
-/its del
-/its delete
-/its rem
-/its remove
-```
-
-* This addon is made by and for `Weird Vibes` of Turtle WoW.  
+By ehawne, made for `Weird Vibes` of Turtle WoW. Version 2.0.0 is adapted to the Forever client.
