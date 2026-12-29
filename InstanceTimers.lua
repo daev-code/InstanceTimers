@@ -77,16 +77,18 @@ end
 
 -- Window -----------------------------------------------------------------------------------------
 local pending
-local function tooltip(widget, build)
+-- instant: without the wait, for the minimap button
+local function tooltip(widget, build, instant)
 	widget:SetScript("OnEnter", function(self)
 		if not InstanceTimersDB.tooltips then return end
 		pending = self
-		C_Timer.After(0.5, function()
+		local function show()
 			if pending ~= self or not self:IsVisible() then return end
 			GameTooltip:SetOwner(self, "ANCHOR_LEFT")
 			build(GameTooltip)
 			GameTooltip:Show()
-		end)
+		end
+		if instant then show() else C_Timer.After(0.5, show) end
 	end)
 	widget:SetScript("OnLeave", function()
 		pending = nil
@@ -221,7 +223,7 @@ local function createMinimapButton()
 		local list = timers()
 		tip:AddLine(summary(list), 1, 1, 1, true)
 		for _, entry in ipairs(list) do tip:AddDoubleLine(entry[1] .. ": " .. entry[2], clock(left(entry))) end
-	end)
+	end, true)
 end
 
 -- Start ------------------------------------------------------------------------------------------
