@@ -11,8 +11,8 @@ Keeps track of the five instances per hour. For the WoW Forever client (Interfac
 | Authors | ehawne |
 | Licence | none stated |
 
-This isn't the authors' version but, at least for now, a quick fix of it. If you want to contribute, please consider
-the original first: see [CONTRIBUTING.md](CONTRIBUTING.md). Problems with our changes belong here, not with the authors.
+This isn't the authors' version but, at least for now, a quick fix of it. The authors aren't responsible for our
+changes. To contribute, please go to the original: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What we changed
 
